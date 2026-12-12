@@ -1,10 +1,10 @@
 # 市场列表 PR 用的 YAML 草稿：复制到 awesome-dsh-plugin/awesome-dsh-plugin 仓库的 data/plugins/ 下，
 # 文件名 <GitHub owner>__dsh-pet-switch.yml，例如 xy__dsh-pet-switch.yml。
-# 把 OWNER 换成你的 GitHub 用户名后提交 PR。
-url: https://github.com/OWNER/dsh-pet-switch
-name: OWNER/dsh-pet-switch
+# 提交 PR 时把本文件复制为 data/plugins/xy1802__dsh-pet-switch.yml。
+url: https://github.com/xy1802/dsh-pet-switch
+name: xy1802/dsh-pet-switch
 category: ui
 description:
   en: 'Adds a whale button beside Settings in the DSH sidebar that shows or restores the dsh-pet whale-girl pet after it was hidden with 显示位置 = none.'
   zh: '在 DSH 侧栏设置齿轮旁加一个鲸鱼按钮：一键显示或隐藏 dsh-pet 鲸鱼娘，即使它被设成「显示位置 = 都不显示」也能召回。'
-icon: https://raw.githubusercontent.com/OWNER/dsh-pet-switch/main/icon.svg
+icon: https://raw.githubusercontent.com/xy1802/dsh-pet-switch/main/icon.svg
