@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pet switch",
+    "description": "Adds a whale button beside Settings in the sidebar that shows or restores the dsh-pet whale-girl pet, even after it was hidden with 显示位置 = none."
+  }
+}
